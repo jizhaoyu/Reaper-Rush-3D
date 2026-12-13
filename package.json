@@ -1,6 +1,6 @@
 {
   "name": "running-fred-3d",
-  "version": "1.5.0",
+  "version": "1.6.0",
   "private": true,
   "type": "module",
   "main": "electron/main.cjs",
@@ -54,6 +54,12 @@
           "arch": [
             "x64"
           ]
+        },
+        {
+          "target": "portable",
+          "arch": [
+            "x64"
+          ]
         }
       ],
       "icon": "build/icon.ico"
@@ -65,8 +71,11 @@
       "createDesktopShortcut": true,
       "createStartMenuShortcut": true,
       "shortcutName": "狂奔费雷德",
-      "artifactName": "狂奔费雷德-Setup-${version}.${ext}",
-      "uninstallDisplayName": "狂奔费雷德 (Running Fred 3D)"
+      "artifactName": "Reaper-Rush-3D-Setup-${version}-${arch}.${ext}",
+      "uninstallDisplayName": "狂奔费雷德 (Reaper Rush 3D)"
+    },
+    "portable": {
+      "artifactName": "Reaper-Rush-3D-Portable-${version}-${arch}.${ext}"
     }
   }
 }

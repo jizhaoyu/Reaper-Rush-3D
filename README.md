@@ -2,6 +2,10 @@
 
 死神紧追不舍。沿着古堡的长廊加速，滑过低梁，借墙跃过断桥，在下一道机关落下前冲向终点。
 
+**[下载 Windows 64 位最新版](https://github.com/jizhaoyu/Reaper-Rush-3D/releases/latest)**
+
+在发布页的 Assets 中任选一个 EXE。想直接试玩可下载 `Portable` 免安装版，需要安装向导和桌面快捷方式可选 `Setup` 安装版。两个版本都可以独立运行，无需安装 Node.js。
+
 ![古堡起跑时的角色、赛道与三种可拾取道具](docs/images/reaper-rush.png)
 
 游戏使用 Three.js 和 TypeScript 开发，可在支持 WebGL 2 的浏览器中运行，也可通过 Electron 启动 Windows 桌面版。游戏内和早期开发文档沿用中文名《狂奔费雷德》。
@@ -46,7 +50,7 @@ npm run dev
 | `npm run build` | 检查 TypeScript 并生成 `dist/` |
 | `npm run preview` | 在本地预览构建结果 |
 | `npm run desktop` | 构建并启动 Windows 桌面版 |
-| `npm run dist:win` | 在 `release/` 生成 Windows x64 安装包 |
+| `npm run dist:win` | 在 `release/` 生成 Windows x64 安装版和免安装版 |
 
 Windows 打包脚本默认使用 `D:\DevEnv\cache`。电脑没有 D 盘时，请先修改 [打包脚本](scripts/package-win.mjs) 中的两个缓存目录。浏览器开发和运行游戏所需的模型、贴图与场景预览均已放在 [public](public/) 中，无需安装 Blender。
 
