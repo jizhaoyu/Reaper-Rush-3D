@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>狂奔费雷德 — Running Fred 3D</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23120d1a'/%3E%3Cpath d='M36 5 17 35h14l-3 24 22-34H36z' fill='%23ffc436'/%3E%3C/svg%3E" />
+  </head>
+  <body>
+    <div id="app">
+      <canvas id="game-canvas"></canvas>
+      <div id="ui-root"></div>
+      <div id="loading-status" role="status" aria-live="polite" style="position:fixed;inset:0;z-index:100;display:flex;flex-direction:column;justify-content:center;align-items:center;padding:24px;text-align:center;background:#120d1a;color:#f6f0ff;font-family:'Microsoft YaHei',sans-serif">
+        <p style="margin:0 0 16px;font-size:28px;font-weight:800;color:#ffc436">狂奔费雷德</p>
+        <p id="loading-message" style="margin:0;font-size:16px;line-height:1.6">正在准备游戏…</p>
+        <p style="margin:12px 0 0;font-size:13px;line-height:1.6;color:#b4a7cc">准备角色与场景，马上就能开跑。</p>
+      </div>
+      <div id="webgl-error" class="hidden">WebGL2 不可用，请检查显卡驱动或硬件加速设置。</div>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

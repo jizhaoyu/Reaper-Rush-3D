@@ -1,0 +1,17 @@
+node_modules/
+dist/
+release/
+output/
+.codegraph/
+.codex/
+.playwright-cli/
+.env
+.env.*
+!.env.example
+__pycache__/
+*.pyc
+blender_assets/blend/
+blender_assets/backup_old_models/
+blender_assets/renders/
+docs/plans/*-auto-compaction.md
+*.log

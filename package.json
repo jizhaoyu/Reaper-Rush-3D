@@ -1,0 +1,72 @@
+{
+  "name": "running-fred-3d",
+  "version": "1.5.0",
+  "private": true,
+  "type": "module",
+  "main": "electron/main.cjs",
+  "author": "Running Fred 3D",
+  "description": "狂奔费雷德 — Blender GLB + Three.js + TypeScript + Electron 3D 动作跑酷游戏",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1 --port 5176",
+    "build": "node scripts/clean-dist.mjs && tsc --noEmit && vite build",
+    "preview": "vite preview --host 127.0.0.1 --port 4176",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "icon": "node scripts/gen-icon.mjs",
+    "desktop": "node scripts/package-win.mjs --run",
+    "smoke": "node scripts/package-win.mjs --smoke",
+    "dist:win": "node scripts/package-win.mjs"
+  },
+  "dependencies": {
+    "three": "^0.174.0"
+  },
+  "devDependencies": {
+    "@types/three": "^0.174.0",
+    "electron": "^45.3.2",
+    "electron-builder": "^26.18.0",
+    "typescript": "^5.7.2",
+    "vite": "^6.2.0",
+    "vitest": "^3.0.5"
+  },
+  "overrides": {
+    "rollup": "4.68.3"
+  },
+  "build": {
+    "appId": "com.runningfred.game3d",
+    "productName": "狂奔费雷德",
+    "copyright": "Copyright © 2026 Running Fred 3D",
+    "directories": {
+      "output": "release",
+      "buildResources": "build"
+    },
+    "files": [
+      "dist/**/*",
+      "electron/**/*",
+      "build/icon.png",
+      "package.json",
+      "!node_modules/**"
+    ],
+    "asar": true,
+    "win": {
+      "target": [
+        {
+          "target": "nsis",
+          "arch": [
+            "x64"
+          ]
+        }
+      ],
+      "icon": "build/icon.ico"
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "perMachine": false,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "狂奔费雷德",
+      "artifactName": "狂奔费雷德-Setup-${version}.${ext}",
+      "uninstallDisplayName": "狂奔费雷德 (Running Fred 3D)"
+    }
+  }
+}
